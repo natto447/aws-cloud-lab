@@ -1,0 +1,14 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+
+# SSH
+*.pem
+
+# VSCode
+.vscode/
+
+# Linux
+.DS_Store
